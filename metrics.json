@@ -1,0 +1,16 @@
+{
+    "test_roc_auc": 0.8587322374472672,
+    "test_pr_auc": 0.7724442841521191,
+    "chosen_thresholds": {
+        "HIGH_RISK_THR": 0.44999999999999996,
+        "MOD_RISK_THR": 0.25
+    },
+    "metrics_at_high_threshold": {
+        "precision": 0.7183600713012478,
+        "recall": 0.6716666666666666
+    },
+    "metrics_at_mod_threshold": {
+        "precision": 0.5834292289988493,
+        "recall": 0.845
+    }
+}

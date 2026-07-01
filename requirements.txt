@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+streamlit
+scikit-learn==1.6.1
+pandas
+numpy>=2.0.0
+pyyaml
+joblib
+requests

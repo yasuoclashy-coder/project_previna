@@ -1,0 +1,9 @@
+baixo:
+  title: "Risco Baixo"
+  recommendation: "O aluno apresenta um baixo risco no momento. Acompanhamento padrão recomendado."
+moderado:
+  title: "Risco Moderado"
+  recommendation: "O aluno apresenta risco moderado. Recomenda-se acompanhamento pelo setor de apoio pedagógico e agendamento de escuta ativa."
+alto:
+  title: "Risco Alto"
+  recommendation: "O aluno apresenta alto risco. Encaminhamento imediato para o setor de psicologia escolar e notificação à coordenação."
